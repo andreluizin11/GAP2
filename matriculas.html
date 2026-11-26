@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matrículas | Escolinha de Futebol G.A.P</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow+Condensed:ital,wght@1,700;1,800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+<header class="site-header"><div class="bar">
+<nav class="main-nav" id="menu" aria-label="Menu principal"><a href="index.html">Home</a><a href="sobre.html">Sobre Nós</a><a href="matriculas.html" class="active">Matrículas</a><a href="categorias.html">Categorias</a><a href="contato.html">Contato</a></nav>
+<a class="logo" href="index.html" aria-label="G.A.P - início"><img src="images/logo.png" alt="Escola de Futebol G.A.P"></a>
+<div class="actions"><a href="login.html">Login</a><a class="btn" href="matriculas.html">MATRICULE-SE JÁ</a>
+<button class="menu-toggle" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button></div>
+</div></header>
+<section class="page-hero" style="--bg:url('images/comemoracao.jpg');--pos:center 30%"><div class="inner"><h1>MATRÍCULAS</h1><p>Em poucos passos seu filho entra para o time.</p></div></section>
+
+<div class="wrap"><h2>Como funciona</h2><div class="passos">
+<div class="passo"><h3>1. Preencha</h3>Complete o formulário com os dados do aluno e do responsável.</div>
+<div class="passo"><h3>2. Envie</h3>Ao enviar, abrimos o WhatsApp com a mensagem pronta para a escolinha.</div>
+<div class="passo"><h3>3. Confirme</h3>Nossa equipe responde, confirma a vaga e combina a aula experimental.</div>
+</div></div>
+
+<div class="wrap"><div class="cols" style="align-items:start">
+<div><h2>Documentos</h2><ul class="lista">
+<li>Documento do aluno (RG ou certidão de nascimento)</li><li>Documento do responsável</li><li>Comprovante de residência</li><li>Atestado médico para atividade física</li><li>1 foto 3x4</li></ul></div>
+<div class="foto"><img src="images/comemoracao.jpg" alt="Alunos da G.A.P comemorando"></div>
+</div></div>
+
+<div class="wrap"><h2>Formulário de matrícula</h2>
+<form data-wa="Nova matrícula - Escolinha G.A.P">
+<div class="campo"><label for="aluno">Nome do aluno</label><input id="aluno" required></div>
+<div class="campo"><label for="nasc">Data de nascimento</label><input id="nasc" type="date" required></div>
+<div class="campo"><label for="resp">Nome do responsável</label><input id="resp" required></div>
+<div class="campo"><label for="tel">Telefone (WhatsApp)</label><input id="tel" type="tel" required></div>
+<div class="campo"><label for="email">E-mail</label><input id="email" type="email"></div>
+<div class="campo"><label for="categoria">Categoria</label><select id="categoria" required><option value="">Selecione</option><option>Sub-6</option><option>Sub-8</option><option>Sub-10</option><option>Sub-12</option><option>Sub-14</option><option>Sub-16</option></select></div>
+<div class="campo full"><label for="obs">Observações de saúde (alergias, restrições)</label><textarea id="obs"></textarea></div>
+<div class="campo full"><button class="btn solid" type="submit">ENVIAR PELO WHATSAPP</button></div>
+<p class="nota">Ao enviar, o WhatsApp abre com os dados preenchidos. Nenhuma informação fica guardada neste site.</p>
+</form></div>
+<footer class="rodape"><div class="in">
+<nav aria-label="Menu do rodapé"><a href="index.html">Home</a><a href="sobre.html">Sobre Nós</a><a href="contato.html">Contato</a></nav>
+<div class="social"><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a><a href="https://wa.me/5511987654321" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div>
+<div><strong>Faça parte do time! Fale Conosco!</strong>Rua dos Esportes, 123 - Tel: (11) 98765-4321</div>
+</div></footer>
+<script src="script.js"></script>
+</body></html>

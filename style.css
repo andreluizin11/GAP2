@@ -1,0 +1,160 @@
+/* Layout desenhado em calc(1600 * var(--u)) de largura; tudo escala com a tela via --u */
+:root {
+  --u: calc(100vw / 1600);
+  --ouro: #f2b01e;
+  --ouro-escuro: #b9831a;
+  --preto: #000;
+  --prata: #e6e6e6;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body { background: var(--preto); }
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+ul { list-style: none; }
+a:focus-visible { outline: 2px solid var(--ouro); outline-offset: calc(4 * var(--u)); }
+
+/* ===== CABEÇALHO ===== */
+.topbar {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: calc(85 * var(--u));
+  background: rgba(0, 0, 0, .88);
+  z-index: 10;
+}
+.nav { position: absolute; top: 0; height: calc(85 * var(--u)); display: flex; align-items: center; font-size: calc(17 * var(--u)); }
+.nav-left { left: calc(235 * var(--u)); gap: calc(36 * var(--u)); }
+.nav-left a, .nav-right > a:first-child { padding: calc(6 * var(--u)) 0; }
+.nav-left a.active { font-weight: 500; border-bottom: 1px solid rgba(255,255,255,.6); }
+.nav-left a:hover, .nav-right a:hover { color: var(--ouro); }
+
+.logo { position: absolute; left: 50%; top: calc(12 * var(--u)); width: calc(136 * var(--u)); transform: translateX(-50%); z-index: 11; }
+.logo img { display: block; width: 100%; }
+
+.nav-right { right: calc(206 * var(--u)); gap: calc(33 * var(--u)); }
+.btn-matricula {
+  display: flex; align-items: center; justify-content: center;
+  width: calc(187 * var(--u)); height: calc(46 * var(--u));
+  border: 2px solid var(--ouro);
+  border-radius: calc(23 * var(--u));
+  color: var(--ouro);
+  font-weight: 700; font-size: calc(16 * var(--u));
+  transition: background .2s, color .2s;
+}
+.btn-matricula:hover { background: var(--ouro); color: #000 !important; }
+
+/* ===== HERO ===== */
+.hero {
+  position: relative;
+  height: calc(780 * var(--u));
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.25) 40%, rgba(0,0,0,.75) 100%),
+    url('images/fundo.jpg') center / cover no-repeat,
+    #0b0b0b;
+  border-bottom: 2px solid var(--ouro);
+}
+.hero img { position: absolute; display: block; }
+
+.bola-topo-esq { left: 0; top: 0; width: calc(240 * var(--u)); }
+.bola-base-esq { left: 0; top: calc(575 * var(--u)); width: calc(270 * var(--u)); }
+.bola-base-dir { left: calc(1355 * var(--u)); top: calc(590 * var(--u)); width: calc(245 * var(--u)); }
+
+.cabeca-esq { left: calc(255 * var(--u)); top: calc(190 * var(--u)); width: calc(270 * var(--u)); }
+.cabeca-dir { left: calc(1075 * var(--u)); top: calc(190 * var(--u)); width: calc(275 * var(--u)); }
+
+.titulo { position: absolute; left: 0; right: 0; top: calc(150 * var(--u)); text-align: center; }
+.titulo span { display: block; }
+.titulo-linha {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-style: italic; font-weight: 800;
+  font-size: calc(60 * var(--u)); line-height: 1;
+  letter-spacing: 1px;
+  background: linear-gradient(180deg, #fff 0%, #cfcfcf 45%, #8c8c8c 100%);
+  -webkit-background-clip: text; background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 3px 2px rgba(0,0,0,.8));
+}
+.titulo-gap {
+  margin-top: calc(4 * var(--u));
+  font-family: 'Archivo Black', sans-serif;
+  font-style: italic;
+  font-size: calc(128 * var(--u)); line-height: 1.05;
+  color: #0a0a0a;
+  -webkit-text-stroke: 3px var(--ouro);
+  text-shadow: 0 0 calc(18 * var(--u)) rgba(242,176,30,.35), 0 calc(6 * var(--u)) calc(6 * var(--u)) rgba(0,0,0,.9);
+}
+
+.pantera { left: calc(625 * var(--u)); top: calc(335 * var(--u)); width: calc(380 * var(--u)); }
+
+.slogan {
+  position: absolute; left: 0; right: 0; top: calc(612 * var(--u));
+  text-align: center;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-style: italic; font-weight: 700;
+  font-size: calc(38 * var(--u)); line-height: 1;
+  color: var(--prata);
+  text-shadow: 0 2px calc(4 * var(--u)) #000;
+}
+
+.beneficios {
+  position: absolute; left: calc(320 * var(--u)); top: calc(662 * var(--u));
+  width: calc(960 * var(--u)); height: calc(90 * var(--u));
+  display: flex;
+  background: rgba(0,0,0,.72);
+  border-top: 1px solid var(--ouro);
+}
+.beneficios li {
+  position: relative;
+  display: flex; align-items: center; gap: calc(22 * var(--u));
+  height: 100%;
+}
+.beneficios li:nth-child(1) { width: calc(373 * var(--u)); padding-left: calc(98 * var(--u)); }
+.beneficios li:nth-child(2) { width: calc(252 * var(--u)); padding-left: calc(4 * var(--u)); }
+.beneficios li:nth-child(3) { width: calc(335 * var(--u)); padding-left: calc(32 * var(--u)); }
+.beneficios li + li::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+  border-left: 2px solid var(--ouro);
+  transform: skewX(-14deg);
+  opacity: .8;
+}
+.beneficios img { position: static; width: calc(60 * var(--u)); height: calc(60 * var(--u)); object-fit: contain; }
+.beneficios span {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-style: italic; font-weight: 700;
+  font-size: calc(26 * var(--u)); line-height: 1.1;
+  color: #f1f1f1;
+}
+
+/* ===== RODAPÉ ===== */
+.rodape {
+  position: relative;
+  height: calc(94 * var(--u));
+  background: var(--preto);
+}
+.rodape-esq {
+  position: absolute; left: calc(219 * var(--u)); top: 0; height: 100%;
+  display: flex; align-items: center; gap: calc(120 * var(--u));
+}
+.rodape-nav { display: flex; gap: calc(30 * var(--u)); font-size: calc(17 * var(--u)); }
+.rodape-nav a:hover { color: var(--ouro); }
+.social { display: flex; gap: calc(9 * var(--u)); margin-left: -91px; }
+.social a {
+  width: calc(30 * var(--u)); height: calc(30 * var(--u)); border-radius: 50%;
+  background: var(--ouro); color: #000;
+  display: flex; align-items: center; justify-content: center;
+  font-size: calc(16 * var(--u));
+}
+.social a:hover { background: #fff; }
+
+.rodape-dir {
+  position: absolute; left: calc(1018 * var(--u)); top: 0; height: 100%;
+  display: flex; flex-direction: column; justify-content: center; gap: calc(4 * var(--u));
+}
+.rodape-dir strong { color: var(--ouro); font-size: calc(21 * var(--u)); font-weight: 700; }
+.rodape-dir span { font-size: calc(17 * var(--u)); }
